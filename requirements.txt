@@ -1,0 +1,37 @@
+aiohttp
+# API server
+fastapi
+uvicorn
+python-multipart
+python-dotenv
+
+# LLM client
+google-generativeai
+
+# Web scraping
+requests
+beautifulsoup4
+playwright
+lxml
+
+# Data analysis
+pandas
+numpy
+scipy
+openpyxl        # for reading Excel files
+xlrd            # for older Excel formats
+
+# Visualization
+matplotlib
+seaborn
+plotly
+pillow          # image handling
+
+# Machine learning (optional, for analysis)
+scikit-learn
+statsmodels
+
+# Data formats
+pyarrow         # for Parquet files
+tabulate        # pretty tables in text
+jsonschema      # validating JSON if needed
